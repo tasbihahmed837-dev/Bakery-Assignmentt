@@ -1,0 +1,151 @@
+body{
+margin:0;
+font-family:Tahoma;
+color:#555;
+}
+
+
+.nav{
+background:#333;
+padding:10px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+box-sizing:border-box;
+}
+
+
+.nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+
+
+.nav li{
+margin:0 15px;
+}
+
+
+.nav a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+
+.header{
+background:url("images/drew-coffman-1872.jpg");
+background-size:cover;
+background-position: center;
+height:420px;
+text-align:center;
+padding-top:140px;
+color: white;
+}
+
+
+.header h1{
+font-size:60px;
+margin-bottom:20px;
+font-family: "Alegreya";
+}
+
+
+.header p{
+font-size: 20px;
+line-height: 1.5;
+margin-bottom: 30px;
+}
+
+
+.header button{
+padding:15px 20px;
+font-size: 15px;
+margin:15px;
+}
+
+
+.about{
+padding:40px;
+background:white;
+overflow:hidden;
+}
+
+
+.about img{
+width:40%;
+float:left;
+margin-right:25px;
+}
+
+
+.about h2{
+margin-top:0;
+font-size: 40px;
+font-family: "Alegreya";
+}
+
+.about p{
+    font-size: 20px;
+}
+
+.location{
+    padding:40px;
+    overflow: hidden;
+}
+
+
+.location img{
+    width: 45%;
+    float:right;
+    margin-left: 20px;
+}
+
+.location p{
+font-size: 20px;
+}
+
+.location h2{
+    font-size: 40px;
+    font-family: "Alegreya";
+}
+
+.products{
+padding:40px;
+text-align:center;
+background:white;
+}
+
+.products h2{
+font-family: "Alegreya";
+font-size: 40px;
+}
+
+.products h3{
+    font-family: "Alegreya";
+    font-size: 30px;
+}
+
+.card{
+width:28%;
+display:inline-block;
+margin:10px;
+}
+
+
+.card img{
+width:100%;
+}
+
+
+.card h3{
+margin:10px 0;
+}
+
